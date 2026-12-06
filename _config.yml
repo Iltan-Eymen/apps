@@ -1,0 +1,6 @@
+title: Apps by İltan Caner
+description: Small, private mobile apps.
+lang: en
+markdown: kramdown
+exclude:
+  - README.md
