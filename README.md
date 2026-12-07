@@ -1,7 +1,7 @@
 # apps
 
 Public website for our apps: the app list and each app's privacy policy, published with GitHub Pages
-at https://iltan987.github.io/apps/.
+at https://iltan-eymen.github.io/apps/.
 
 - `save-to-gallery/privacy/index.md` is the **only** copy of the Save to Gallery privacy policy.
   Edit it here; the Play Console listing and the app link to the published page.
